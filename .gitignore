@@ -1,0 +1,34 @@
+# --- SÉCURITÉ ---
+*.key
+*.secret
+*.token
+*.env
+.credentials
+
+# --- FICHIERS CACHE ET TEMPORAIRES ---
+*~
+*.swp
+*.bak
+.cache/
+.local/share/Trash/
+.npm/
+
+.git/
+
+# VS Code
+.vscode/
+
+# Neovim
+.nvim/swap/
+.nvim/backup/
+.nvim/shada/
+
+# --- CACHES SYSTÈME ET APPLICATIONS ---
+# Logs
+*.log
+logs/
+
+# Fichiers de session et de données temporaires
+/hyprland/hyprctl.log
+/waybar/cache/
+/nvim/bundle/
